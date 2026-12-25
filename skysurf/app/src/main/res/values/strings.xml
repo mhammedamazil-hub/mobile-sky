@@ -1,4 +1,0 @@
-<resources>
-    <string name="app_name">Skysurf</string>
-    <string name="service_description">Reads the screen and taps for you when you ask it to by voice. The screen text, and a screenshot when needed, are sent to the Google Gemini API while a command is running.</string>
-</resources>
