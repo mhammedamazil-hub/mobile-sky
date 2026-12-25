@@ -10,6 +10,9 @@ permissions:
 
 jobs:
   build:
+    # The skysurf/ tree was deleted from this repo (see base commit
+    # "Delete skysurf directory"); skip gracefully until/unless it returns.
+    if: ${{ hashFiles('skysurf/gradlew') != '' }}
     runs-on: ubuntu-latest
     steps:
       - name: Check out repo

@@ -1,0 +1,50 @@
+name: Blender-Rust CI
+
+on:
+  push:
+    branches: [main, "arena/*"]
+    paths:
+      - "crates/**"
+      - "Cargo.toml"
+      - "migration-registry/**"
+      - "tools/**"
+      - ".github/workflows/blender-rust.yml"
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repo
+        uses: actions/checkout@v4
+
+      - name: Install Rust (stable, fmt + clippy)
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt, clippy
+
+      - name: Format check
+        run: cargo fmt --all --check
+
+      - name: Clippy (warnings denied)
+        run: cargo clippy --workspace --all-targets -- -D warnings
+
+      - name: Unit tests
+        run: cargo test --workspace
+
+      - name: Registry sanity (exactly 100 teams, valid JSON)
+        run: |
+          python3 - << 'PY'
+          import json
+          teams = json.load(open("migration-registry/teams.json"))
+          inv = json.load(open("migration-registry/inventory.json"))
+          assert teams["team_count"] == 100 and len(teams["teams"]) == 100
+          assert all(t["agents_running_now"] == 0 for t in teams["teams"]), \
+              "agents_running_now must stay 0 unless a real executor exists"
+          assert inv["blender"]["total_files"] > 0
+          print("registry OK:", inv["blender"]["commit"][:12], inv["blender"]["total_files"], "upstream files")
+          PY

@@ -1,0 +1,1904 @@
+{
+  "generated_at": "2026-12-25",
+  "upstream_blender_commit": "5087d6fa7c838975ab2b2cad161d607fe94ca187",
+  "staffing_honesty": "1 leader + 10 specialists per team is the TARGET organization from the mission. agents_running_now is 0 for every team: no agents are claimed to be running. Work is executed by available capacity (in the founding sandbox: 2 CPUs) and recorded here as it lands with tests.",
+  "team_count": 100,
+  "teams": [
+    {
+      "id": "T001",
+      "division": "Build, Test & Third-Party",
+      "owned_unit": "build_files",
+      "owned_paths_sample": [
+        "build_files/build_environment",
+        "build_files/build_environment/cmake",
+        "build_files/build_environment/linux",
+        "build_files/build_environment/macos",
+        "build_files/build_environment/patches"
+      ],
+      "total_files": 346,
+      "native_source_files": 1,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T002",
+      "division": "IO, Formats & Media",
+      "owned_unit": "extern/audaspace",
+      "owned_paths_sample": [
+        "extern/audaspace",
+        "extern/audaspace/bindings/C",
+        "extern/audaspace/bindings/doc",
+        "extern/audaspace/bindings/python",
+        "extern/audaspace/bindings/python/examples"
+      ],
+      "total_files": 370,
+      "native_source_files": 337,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T003",
+      "division": "Build, Test & Third-Party",
+      "owned_unit": "extern/binreloc",
+      "owned_paths_sample": [
+        "extern/binreloc",
+        "extern/binreloc/include"
+      ],
+      "total_files": 4,
+      "native_source_files": 2,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T004",
+      "division": "Animation, Rigging & Simulation",
+      "owned_unit": "extern/bullet2",
+      "owned_paths_sample": [
+        "extern/bullet2",
+        "extern/bullet2/patches",
+        "extern/bullet2/src",
+        "extern/bullet2/src/BulletCollision/BroadphaseCollision",
+        "extern/bullet2/src/BulletCollision/CollisionDispatch"
+      ],
+      "total_files": 439,
+      "native_source_files": 435,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T005",
+      "division": "GPU, Draw & Windowing",
+      "owned_unit": "extern/cuew",
+      "owned_paths_sample": [
+        "extern/cuew",
+        "extern/cuew/include",
+        "extern/cuew/src"
+      ],
+      "total_files": 6,
+      "native_source_files": 2,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T006",
+      "division": "Geometry & Mesh Systems",
+      "owned_unit": "extern/curve_fit_nd",
+      "owned_paths_sample": [
+        "extern/curve_fit_nd",
+        "extern/curve_fit_nd/intern"
+      ],
+      "total_files": 11,
+      "native_source_files": 9,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T007",
+      "division": "Build, Test & Third-Party",
+      "owned_unit": "extern/fast_float",
+      "owned_paths_sample": [
+        "extern/fast_float"
+      ],
+      "total_files": 5,
+      "native_source_files": 1,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T008",
+      "division": "Build, Test & Third-Party",
+      "owned_unit": "extern/gflags",
+      "owned_paths_sample": [
+        "extern/gflags",
+        "extern/gflags/src",
+        "extern/gflags/src/gflags"
+      ],
+      "total_files": 19,
+      "native_source_files": 12,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T009",
+      "division": "GPU, Draw & Windowing",
+      "owned_unit": "extern/glew-es + tests",
+      "owned_paths_sample": [
+        "extern/glew-es",
+        "tests"
+      ],
+      "total_files": 2,
+      "native_source_files": 0,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T010",
+      "division": "Build, Test & Third-Party",
+      "owned_unit": "extern/glog",
+      "owned_paths_sample": [
+        "extern/glog",
+        "extern/glog/include/glog",
+        "extern/glog/src",
+        "extern/glog/src/base",
+        "extern/glog/src/windows"
+      ],
+      "total_files": 49,
+      "native_source_files": 41,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T011",
+      "division": "Build, Test & Third-Party",
+      "owned_unit": "extern/gmock",
+      "owned_paths_sample": [
+        "extern/gmock",
+        "extern/gmock/include/gmock",
+        "extern/gmock/include/gmock/internal",
+        "extern/gmock/include/gmock/internal/custom",
+        "extern/gmock/src"
+      ],
+      "total_files": 28,
+      "native_source_files": 22,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T012",
+      "division": "Build, Test & Third-Party",
+      "owned_unit": "extern/gtest",
+      "owned_paths_sample": [
+        "extern/gtest",
+        "extern/gtest/include/gtest",
+        "extern/gtest/include/gtest/internal",
+        "extern/gtest/include/gtest/internal/custom",
+        "extern/gtest/patches"
+      ],
+      "total_files": 44,
+      "native_source_files": 35,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T013",
+      "division": "GPU, Draw & Windowing",
+      "owned_unit": "extern/hipew",
+      "owned_paths_sample": [
+        "extern/hipew",
+        "extern/hipew/include",
+        "extern/hipew/src"
+      ],
+      "total_files": 6,
+      "native_source_files": 3,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T014",
+      "division": "IO, Formats & Media",
+      "owned_unit": "extern/json",
+      "owned_paths_sample": [
+        "extern/json",
+        "extern/json/include"
+      ],
+      "total_files": 3,
+      "native_source_files": 1,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T015",
+      "division": "Animation, Rigging & Simulation",
+      "owned_unit": "extern/mantaflow",
+      "owned_paths_sample": [
+        "extern/mantaflow",
+        "extern/mantaflow/helper/pwrapper",
+        "extern/mantaflow/helper/util",
+        "extern/mantaflow/patches",
+        "extern/mantaflow/preprocessed"
+      ],
+      "total_files": 130,
+      "native_source_files": 114,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T016",
+      "division": "Build, Test & Third-Party",
+      "owned_unit": "extern/md4c",
+      "owned_paths_sample": [
+        "extern/md4c"
+      ],
+      "total_files": 5,
+      "native_source_files": 2,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T017",
+      "division": "Geometry & Mesh Systems",
+      "owned_unit": "extern/quadriflow",
+      "owned_paths_sample": [
+        "extern/quadriflow",
+        "extern/quadriflow/3rd/lemon-1.3.1",
+        "extern/quadriflow/3rd/lemon-1.3.1/cmake",
+        "extern/quadriflow/3rd/lemon-1.3.1/cmake/nsis",
+        "extern/quadriflow/3rd/lemon-1.3.1/contrib"
+      ],
+      "total_files": 237,
+      "native_source_files": 205,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T018",
+      "division": "Core Architecture & Memory",
+      "owned_unit": "extern/rangetree",
+      "owned_paths_sample": [
+        "extern/rangetree",
+        "extern/rangetree/intern"
+      ],
+      "total_files": 5,
+      "native_source_files": 3,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T019",
+      "division": "Rendering: Cycles & Core Render",
+      "owned_unit": "extern/renderdoc",
+      "owned_paths_sample": [
+        "extern/renderdoc",
+        "extern/renderdoc/include"
+      ],
+      "total_files": 2,
+      "native_source_files": 1,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T020",
+      "division": "IO, Formats & Media",
+      "owned_unit": "extern/tinygltf",
+      "owned_paths_sample": [
+        "extern/tinygltf"
+      ],
+      "total_files": 2,
+      "native_source_files": 1,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T021",
+      "division": "IO, Formats & Media",
+      "owned_unit": "extern/toml11",
+      "owned_paths_sample": [
+        "extern/toml11"
+      ],
+      "total_files": 4,
+      "native_source_files": 1,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T022",
+      "division": "Core Architecture & Memory",
+      "owned_unit": "extern/tracy_profiler",
+      "owned_paths_sample": [
+        "extern/tracy_profiler"
+      ],
+      "total_files": 2,
+      "native_source_files": 0,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T023",
+      "division": "IO, Formats & Media",
+      "owned_unit": "extern/ufbx",
+      "owned_paths_sample": [
+        "extern/ufbx"
+      ],
+      "total_files": 5,
+      "native_source_files": 2,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T024",
+      "division": "GPU, Draw & Windowing",
+      "owned_unit": "extern/volk",
+      "owned_paths_sample": [
+        "extern/volk"
+      ],
+      "total_files": 8,
+      "native_source_files": 3,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T025",
+      "division": "GPU, Draw & Windowing",
+      "owned_unit": "extern/vulkan_memory_allocator",
+      "owned_paths_sample": [
+        "extern/vulkan_memory_allocator"
+      ],
+      "total_files": 6,
+      "native_source_files": 2,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T026",
+      "division": "Build, Test & Third-Party",
+      "owned_unit": "extern/wcwidth",
+      "owned_paths_sample": [
+        "extern/wcwidth"
+      ],
+      "total_files": 4,
+      "native_source_files": 2,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T027",
+      "division": "Build, Test & Third-Party",
+      "owned_unit": "extern/wintab",
+      "owned_paths_sample": [
+        "extern/wintab",
+        "extern/wintab/include"
+      ],
+      "total_files": 3,
+      "native_source_files": 2,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T028",
+      "division": "Build, Test & Third-Party",
+      "owned_unit": "extern/xdnd",
+      "owned_paths_sample": [
+        "extern/xdnd"
+      ],
+      "total_files": 4,
+      "native_source_files": 2,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T029",
+      "division": "Build, Test & Third-Party",
+      "owned_unit": "extern/xxhash",
+      "owned_paths_sample": [
+        "extern/xxhash"
+      ],
+      "total_files": 5,
+      "native_source_files": 2,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T030",
+      "division": "Core Architecture & Memory",
+      "owned_unit": "intern/clog",
+      "owned_paths_sample": [
+        "intern/clog"
+      ],
+      "total_files": 3,
+      "native_source_files": 2,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T031",
+      "division": "Rendering: Cycles & Core Render",
+      "owned_unit": "intern/cycles",
+      "owned_paths_sample": [
+        "intern/cycles",
+        "intern/cycles/app",
+        "intern/cycles/app/opengl",
+        "intern/cycles/blender",
+        "intern/cycles/blender/addon"
+      ],
+      "total_files": 964,
+      "native_source_files": 911,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T032",
+      "division": "Core Architecture & Memory",
+      "owned_unit": "intern/dbus_dynload",
+      "owned_paths_sample": [
+        "intern/dbus_dynload",
+        "intern/dbus_dynload/extern",
+        "intern/dbus_dynload/intern"
+      ],
+      "total_files": 6,
+      "native_source_files": 5,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T033",
+      "division": "Geometry & Mesh Systems",
+      "owned_unit": "intern/draco_bridge",
+      "owned_paths_sample": [
+        "intern/draco_bridge",
+        "intern/draco_bridge/intern"
+      ],
+      "total_files": 7,
+      "native_source_files": 6,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T034",
+      "division": "Geometry & Mesh Systems",
+      "owned_unit": "intern/dualcon",
+      "owned_paths_sample": [
+        "intern/dualcon",
+        "intern/dualcon/intern"
+      ],
+      "total_files": 17,
+      "native_source_files": 15,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T035",
+      "division": "Animation, Rigging & Simulation",
+      "owned_unit": "intern/eigen",
+      "owned_paths_sample": [
+        "intern/eigen",
+        "intern/eigen/intern"
+      ],
+      "total_files": 10,
+      "native_source_files": 9,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T036",
+      "division": "GPU, Draw & Windowing",
+      "owned_unit": "intern/ghost",
+      "owned_paths_sample": [
+        "intern/ghost",
+        "intern/ghost/intern",
+        "intern/ghost/test",
+        "intern/ghost/test/multitest"
+      ],
+      "total_files": 152,
+      "native_source_files": 150,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T037",
+      "division": "Core Architecture & Memory",
+      "owned_unit": "intern/guardedalloc",
+      "owned_paths_sample": [
+        "intern/guardedalloc",
+        "intern/guardedalloc/intern",
+        "intern/guardedalloc/test/simpletest",
+        "intern/guardedalloc/tests"
+      ],
+      "total_files": 16,
+      "native_source_files": 15,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T038",
+      "division": "Animation, Rigging & Simulation",
+      "owned_unit": "intern/iksolver",
+      "owned_paths_sample": [
+        "intern/iksolver",
+        "intern/iksolver/extern",
+        "intern/iksolver/intern"
+      ],
+      "total_files": 12,
+      "native_source_files": 11,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T039",
+      "division": "Animation, Rigging & Simulation",
+      "owned_unit": "intern/itasc",
+      "owned_paths_sample": [
+        "intern/itasc",
+        "intern/itasc/kdl",
+        "intern/itasc/kdl/utilities"
+      ],
+      "total_files": 85,
+      "native_source_files": 80,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T040",
+      "division": "IO, Formats & Media",
+      "owned_unit": "intern/ktx_bridge",
+      "owned_paths_sample": [
+        "intern/ktx_bridge",
+        "intern/ktx_bridge/intern"
+      ],
+      "total_files": 7,
+      "native_source_files": 6,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T041",
+      "division": "Core Architecture & Memory",
+      "owned_unit": "intern/libc_compat",
+      "owned_paths_sample": [
+        "intern/libc_compat"
+      ],
+      "total_files": 2,
+      "native_source_files": 1,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T042",
+      "division": "IO, Formats & Media",
+      "owned_unit": "intern/libmv",
+      "owned_paths_sample": [
+        "intern/libmv",
+        "intern/libmv/intern",
+        "intern/libmv/libmv/autotrack",
+        "intern/libmv/libmv/base",
+        "intern/libmv/libmv/build"
+      ],
+      "total_files": 179,
+      "native_source_files": 171,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T043",
+      "division": "Animation, Rigging & Simulation",
+      "owned_unit": "intern/mantaflow",
+      "owned_paths_sample": [
+        "intern/mantaflow",
+        "intern/mantaflow/extern",
+        "intern/mantaflow/intern",
+        "intern/mantaflow/intern/strings"
+      ],
+      "total_files": 10,
+      "native_source_files": 9,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T044",
+      "division": "Core Architecture & Memory",
+      "owned_unit": "intern/memutil",
+      "owned_paths_sample": [
+        "intern/memutil",
+        "intern/memutil/intern"
+      ],
+      "total_files": 10,
+      "native_source_files": 9,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T045",
+      "division": "Geometry & Mesh Systems",
+      "owned_unit": "intern/meshoptimizer_bridge",
+      "owned_paths_sample": [
+        "intern/meshoptimizer_bridge",
+        "intern/meshoptimizer_bridge/intern"
+      ],
+      "total_files": 7,
+      "native_source_files": 6,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T046",
+      "division": "Geometry & Mesh Systems",
+      "owned_unit": "intern/mikktspace",
+      "owned_paths_sample": [
+        "intern/mikktspace"
+      ],
+      "total_files": 6,
+      "native_source_files": 4,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T047",
+      "division": "IO, Formats & Media",
+      "owned_unit": "intern/opensubdiv",
+      "owned_paths_sample": [
+        "intern/opensubdiv",
+        "intern/opensubdiv/internal/base",
+        "intern/opensubdiv/internal/evaluator",
+        "intern/opensubdiv/internal/evaluator/shaders",
+        "intern/opensubdiv/internal/evaluator/shaders/infos"
+      ],
+      "total_files": 38,
+      "native_source_files": 37,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T048",
+      "division": "IO, Formats & Media",
+      "owned_unit": "intern/openvdb",
+      "owned_paths_sample": [
+        "intern/openvdb"
+      ],
+      "total_files": 4,
+      "native_source_files": 3,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T049",
+      "division": "Core Architecture & Memory",
+      "owned_unit": "intern/profile",
+      "owned_paths_sample": [
+        "intern/profile"
+      ],
+      "total_files": 2,
+      "native_source_files": 1,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T050",
+      "division": "Geometry & Mesh Systems",
+      "owned_unit": "intern/quadriflow",
+      "owned_paths_sample": [
+        "intern/quadriflow"
+      ],
+      "total_files": 3,
+      "native_source_files": 2,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T051",
+      "division": "Rendering: Cycles & Core Render",
+      "owned_unit": "intern/renderdoc_dynload",
+      "owned_paths_sample": [
+        "intern/renderdoc_dynload",
+        "intern/renderdoc_dynload/include",
+        "intern/renderdoc_dynload/intern"
+      ],
+      "total_files": 3,
+      "native_source_files": 2,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T052",
+      "division": "Animation, Rigging & Simulation",
+      "owned_unit": "intern/rigidbody",
+      "owned_paths_sample": [
+        "intern/rigidbody"
+      ],
+      "total_files": 5,
+      "native_source_files": 4,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T053",
+      "division": "IO, Formats & Media",
+      "owned_unit": "intern/sky",
+      "owned_paths_sample": [
+        "intern/sky",
+        "intern/sky/include",
+        "intern/sky/source"
+      ],
+      "total_files": 8,
+      "native_source_files": 7,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T054",
+      "division": "Geometry & Mesh Systems",
+      "owned_unit": "intern/slim",
+      "owned_paths_sample": [
+        "intern/slim",
+        "intern/slim/intern"
+      ],
+      "total_files": 22,
+      "native_source_files": 21,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T055",
+      "division": "Core Architecture & Memory",
+      "owned_unit": "intern/uriconvert",
+      "owned_paths_sample": [
+        "intern/uriconvert"
+      ],
+      "total_files": 3,
+      "native_source_files": 2,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T056",
+      "division": "Core Architecture & Memory",
+      "owned_unit": "intern/utfconv",
+      "owned_paths_sample": [
+        "intern/utfconv"
+      ],
+      "total_files": 5,
+      "native_source_files": 4,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T057",
+      "division": "Core Architecture & Memory",
+      "owned_unit": "intern/wayland_dynload",
+      "owned_paths_sample": [
+        "intern/wayland_dynload",
+        "intern/wayland_dynload/extern",
+        "intern/wayland_dynload/intern"
+      ],
+      "total_files": 10,
+      "native_source_files": 9,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T058",
+      "division": "Nodes, Python & Scripting",
+      "owned_unit": "scripts/modules",
+      "owned_paths_sample": [
+        "scripts/modules",
+        "scripts/modules/_bl_console_utils",
+        "scripts/modules/_bl_console_utils/autocomplete",
+        "scripts/modules/_bl_i18n_utils",
+        "scripts/modules/_bl_previews_utils"
+      ],
+      "total_files": 113,
+      "native_source_files": 0,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T059",
+      "division": "Nodes, Python & Scripting",
+      "owned_unit": "scripts/startup",
+      "owned_paths_sample": [
+        "scripts/startup",
+        "scripts/startup/bl_app_templates_system/2D_Animation",
+        "scripts/startup/bl_app_templates_system/Sculpting",
+        "scripts/startup/bl_app_templates_system/Storyboarding",
+        "scripts/startup/bl_app_templates_system/VFX"
+      ],
+      "total_files": 130,
+      "native_source_files": 0,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T060",
+      "division": "Animation, Rigging & Simulation",
+      "owned_unit": "source/blender/animrig",
+      "owned_paths_sample": [
+        "source/blender/animrig",
+        "source/blender/animrig/intern"
+      ],
+      "total_files": 53,
+      "native_source_files": 52,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T061",
+      "division": "DNA, RNA & Dependency Graph",
+      "owned_unit": "source/blender/asset_system",
+      "owned_paths_sample": [
+        "source/blender/asset_system",
+        "source/blender/asset_system/intern",
+        "source/blender/asset_system/intern/library_types",
+        "source/blender/asset_system/tests"
+      ],
+      "total_files": 47,
+      "native_source_files": 46,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T062",
+      "division": "IO, Formats & Media",
+      "owned_unit": "source/blender/blendthumb",
+      "owned_paths_sample": [
+        "source/blender/blendthumb",
+        "source/blender/blendthumb/src"
+      ],
+      "total_files": 11,
+      "native_source_files": 8,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T063",
+      "division": "Editors & Application",
+      "owned_unit": "source/blender/blenfont",
+      "owned_paths_sample": [
+        "source/blender/blenfont",
+        "source/blender/blenfont/intern",
+        "source/blender/blenfont/tests"
+      ],
+      "total_files": 15,
+      "native_source_files": 14,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T064",
+      "division": "Editors & Application",
+      "owned_unit": "source/blender/blenkernel",
+      "owned_paths_sample": [
+        "source/blender/blenkernel",
+        "source/blender/blenkernel/intern"
+      ],
+      "total_files": 615,
+      "native_source_files": 614,
+      "status": "partial",
+      "rust_deliverables": [
+        "crates/blender-version (BKE_blender_version.h + blender.cc version-string fns only)"
+      ],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T065",
+      "division": "Core Architecture & Memory",
+      "owned_unit": "source/blender/blenlib",
+      "owned_paths_sample": [
+        "source/blender/blenlib",
+        "source/blender/blenlib/intern",
+        "source/blender/blenlib/tests",
+        "source/blender/blenlib/tests/performance"
+      ],
+      "total_files": 517,
+      "native_source_files": 515,
+      "status": "in_progress",
+      "rust_deliverables": [
+        "crates/blender-math"
+      ],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T066",
+      "division": "Editors & Application",
+      "owned_unit": "source/blender/blenloader",
+      "owned_paths_sample": [
+        "source/blender/blenloader",
+        "source/blender/blenloader/intern",
+        "source/blender/blenloader/tests"
+      ],
+      "total_files": 43,
+      "native_source_files": 42,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T067",
+      "division": "Editors & Application",
+      "owned_unit": "source/blender/blenloader_core",
+      "owned_paths_sample": [
+        "source/blender/blenloader_core",
+        "source/blender/blenloader_core/intern"
+      ],
+      "total_files": 7,
+      "native_source_files": 6,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T068",
+      "division": "IO, Formats & Media",
+      "owned_unit": "source/blender/blentranslation",
+      "owned_paths_sample": [
+        "source/blender/blentranslation",
+        "source/blender/blentranslation/intern",
+        "source/blender/blentranslation/msgfmt"
+      ],
+      "total_files": 12,
+      "native_source_files": 10,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T069",
+      "division": "Geometry & Mesh Systems",
+      "owned_unit": "source/blender/bmesh",
+      "owned_paths_sample": [
+        "source/blender/bmesh",
+        "source/blender/bmesh/intern",
+        "source/blender/bmesh/operators",
+        "source/blender/bmesh/tests",
+        "source/blender/bmesh/tools"
+      ],
+      "total_files": 150,
+      "native_source_files": 149,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T070",
+      "division": "Rendering: Cycles & Core Render",
+      "owned_unit": "source/blender/compositor",
+      "owned_paths_sample": [
+        "source/blender/compositor",
+        "source/blender/compositor/algorithms",
+        "source/blender/compositor/algorithms/intern",
+        "source/blender/compositor/cached_resources",
+        "source/blender/compositor/cached_resources/intern"
+      ],
+      "total_files": 377,
+      "native_source_files": 375,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T071",
+      "division": "Editors & Application",
+      "owned_unit": "source/blender/cpucheck",
+      "owned_paths_sample": [
+        "source/blender/cpucheck"
+      ],
+      "total_files": 2,
+      "native_source_files": 1,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T072",
+      "division": "Editors & Application",
+      "owned_unit": "source/blender/datatoc",
+      "owned_paths_sample": [
+        "source/blender/datatoc"
+      ],
+      "total_files": 2,
+      "native_source_files": 1,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T073",
+      "division": "DNA, RNA & Dependency Graph",
+      "owned_unit": "source/blender/depsgraph",
+      "owned_paths_sample": [
+        "source/blender/depsgraph",
+        "source/blender/depsgraph/intern",
+        "source/blender/depsgraph/intern/builder",
+        "source/blender/depsgraph/intern/debug",
+        "source/blender/depsgraph/intern/eval"
+      ],
+      "total_files": 129,
+      "native_source_files": 128,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T074",
+      "division": "GPU, Draw & Windowing",
+      "owned_unit": "source/blender/draw",
+      "owned_paths_sample": [
+        "source/blender/draw",
+        "source/blender/draw/engines/compositor",
+        "source/blender/draw/engines/eevee",
+        "source/blender/draw/engines/eevee/shaders",
+        "source/blender/draw/engines/external"
+      ],
+      "total_files": 565,
+      "native_source_files": 557,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T075",
+      "division": "Editors & Application",
+      "owned_unit": "source/blender/editors",
+      "owned_paths_sample": [
+        "source/blender/editors",
+        "source/blender/editors/animation",
+        "source/blender/editors/armature",
+        "source/blender/editors/asset",
+        "source/blender/editors/asset/intern"
+      ],
+      "total_files": 1254,
+      "native_source_files": 1200,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T076",
+      "division": "IO, Formats & Media",
+      "owned_unit": "source/blender/freestyle",
+      "owned_paths_sample": [
+        "source/blender/freestyle",
+        "source/blender/freestyle/intern/application",
+        "source/blender/freestyle/intern/blender_interface",
+        "source/blender/freestyle/intern/geometry",
+        "source/blender/freestyle/intern/image"
+      ],
+      "total_files": 526,
+      "native_source_files": 525,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T077",
+      "division": "DNA, RNA & Dependency Graph",
+      "owned_unit": "source/blender/functions",
+      "owned_paths_sample": [
+        "source/blender/functions",
+        "source/blender/functions/intern",
+        "source/blender/functions/tests"
+      ],
+      "total_files": 44,
+      "native_source_files": 43,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T078",
+      "division": "Geometry & Mesh Systems",
+      "owned_unit": "source/blender/geometry",
+      "owned_paths_sample": [
+        "source/blender/geometry",
+        "source/blender/geometry/intern",
+        "source/blender/geometry/tests",
+        "source/blender/geometry/xpbd",
+        "source/blender/geometry/xpbd/intern"
+      ],
+      "total_files": 125,
+      "native_source_files": 124,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T079",
+      "division": "GPU, Draw & Windowing",
+      "owned_unit": "source/blender/gpu",
+      "owned_paths_sample": [
+        "source/blender/gpu",
+        "source/blender/gpu/dummy",
+        "source/blender/gpu/intern",
+        "source/blender/gpu/metal",
+        "source/blender/gpu/metal/kernels"
+      ],
+      "total_files": 722,
+      "native_source_files": 700,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T080",
+      "division": "Animation, Rigging & Simulation",
+      "owned_unit": "source/blender/ikplugin",
+      "owned_paths_sample": [
+        "source/blender/ikplugin",
+        "source/blender/ikplugin/intern"
+      ],
+      "total_files": 8,
+      "native_source_files": 7,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T081",
+      "division": "IO, Formats & Media",
+      "owned_unit": "source/blender/imbuf",
+      "owned_paths_sample": [
+        "source/blender/imbuf",
+        "source/blender/imbuf/intern",
+        "source/blender/imbuf/intern/cineon",
+        "source/blender/imbuf/intern/oiio",
+        "source/blender/imbuf/intern/openexr"
+      ],
+      "total_files": 156,
+      "native_source_files": 150,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T082",
+      "division": "Editors & Application",
+      "owned_unit": "source/blender/io",
+      "owned_paths_sample": [
+        "source/blender/io",
+        "source/blender/io/alembic",
+        "source/blender/io/alembic/exporter",
+        "source/blender/io/alembic/intern",
+        "source/blender/io/alembic/tests"
+      ],
+      "total_files": 346,
+      "native_source_files": 334,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T083",
+      "division": "DNA, RNA & Dependency Graph",
+      "owned_unit": "source/blender/makesdna",
+      "owned_paths_sample": [
+        "source/blender/makesdna",
+        "source/blender/makesdna/intern",
+        "source/blender/makesdna/tests",
+        "source/blender/makesdna/tests/dna"
+      ],
+      "total_files": 114,
+      "native_source_files": 111,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T084",
+      "division": "DNA, RNA & Dependency Graph",
+      "owned_unit": "source/blender/makesrna",
+      "owned_paths_sample": [
+        "source/blender/makesrna",
+        "source/blender/makesrna/intern",
+        "source/blender/makesrna/rna_cleanup"
+      ],
+      "total_files": 144,
+      "native_source_files": 138,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T085",
+      "division": "Geometry & Mesh Systems",
+      "owned_unit": "source/blender/modifiers",
+      "owned_paths_sample": [
+        "source/blender/modifiers",
+        "source/blender/modifiers/intern",
+        "source/blender/modifiers/intern/lineart"
+      ],
+      "total_files": 109,
+      "native_source_files": 108,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T086",
+      "division": "Nodes, Python & Scripting",
+      "owned_unit": "source/blender/nodes",
+      "owned_paths_sample": [
+        "source/blender/nodes",
+        "source/blender/nodes/composite",
+        "source/blender/nodes/composite/include",
+        "source/blender/nodes/composite/nodes",
+        "source/blender/nodes/function"
+      ],
+      "total_files": 740,
+      "native_source_files": 733,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T087",
+      "division": "Nodes, Python & Scripting",
+      "owned_unit": "source/blender/python",
+      "owned_paths_sample": [
+        "source/blender/python",
+        "source/blender/python/bmesh",
+        "source/blender/python/generic",
+        "source/blender/python/gpu",
+        "source/blender/python/intern"
+      ],
+      "total_files": 209,
+      "native_source_files": 202,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T088",
+      "division": "Rendering: Cycles & Core Render",
+      "owned_unit": "source/blender/render",
+      "owned_paths_sample": [
+        "source/blender/render",
+        "source/blender/render/hydra",
+        "source/blender/render/intern"
+      ],
+      "total_files": 44,
+      "native_source_files": 42,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T089",
+      "division": "Animation, Rigging & Simulation",
+      "owned_unit": "source/blender/sequencer",
+      "owned_paths_sample": [
+        "source/blender/sequencer",
+        "source/blender/sequencer/intern",
+        "source/blender/sequencer/intern/cache",
+        "source/blender/sequencer/intern/effects",
+        "source/blender/sequencer/intern/modifiers"
+      ],
+      "total_files": 97,
+      "native_source_files": 96,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T090",
+      "division": "Nodes, Python & Scripting",
+      "owned_unit": "source/blender/shader_fx",
+      "owned_paths_sample": [
+        "source/blender/shader_fx",
+        "source/blender/shader_fx/intern"
+      ],
+      "total_files": 15,
+      "native_source_files": 14,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T091",
+      "division": "Animation, Rigging & Simulation",
+      "owned_unit": "source/blender/simulation",
+      "owned_paths_sample": [
+        "source/blender/simulation",
+        "source/blender/simulation/intern"
+      ],
+      "total_files": 9,
+      "native_source_files": 8,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T092",
+      "division": "GPU, Draw & Windowing",
+      "owned_unit": "source/blender/windowmanager",
+      "owned_paths_sample": [
+        "source/blender/windowmanager",
+        "source/blender/windowmanager/gizmo",
+        "source/blender/windowmanager/gizmo/intern",
+        "source/blender/windowmanager/intern",
+        "source/blender/windowmanager/message_bus"
+      ],
+      "total_files": 81,
+      "native_source_files": 80,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T093",
+      "division": "Editors & Application",
+      "owned_unit": "source/creator",
+      "owned_paths_sample": [
+        "source/creator"
+      ],
+      "total_files": 9,
+      "native_source_files": 6,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T094",
+      "division": "Nodes, Python & Scripting",
+      "owned_unit": "tests/blender_as_python_module",
+      "owned_paths_sample": [
+        "tests/blender_as_python_module"
+      ],
+      "total_files": 3,
+      "native_source_files": 0,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T095",
+      "division": "Build, Test & Third-Party",
+      "owned_unit": "tests/coverage",
+      "owned_paths_sample": [
+        "tests/coverage",
+        "tests/coverage/coverage_report"
+      ],
+      "total_files": 7,
+      "native_source_files": 0,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T096",
+      "division": "Build, Test & Third-Party",
+      "owned_unit": "tests/files",
+      "owned_paths_sample": [
+        "tests/files/alembic",
+        "tests/files/alembic/compare",
+        "tests/files/alembic/compare/reference",
+        "tests/files/animation",
+        "tests/files/asset_library"
+      ],
+      "total_files": 7661,
+      "native_source_files": 0,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T097",
+      "division": "Build, Test & Third-Party",
+      "owned_unit": "tests/gtests",
+      "owned_paths_sample": [
+        "tests/gtests",
+        "tests/gtests/runner",
+        "tests/gtests/testing"
+      ],
+      "total_files": 7,
+      "native_source_files": 4,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T098",
+      "division": "Build, Test & Third-Party",
+      "owned_unit": "tests/performance",
+      "owned_paths_sample": [
+        "tests/performance",
+        "tests/performance/api",
+        "tests/performance/tests"
+      ],
+      "total_files": 25,
+      "native_source_files": 0,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T099",
+      "division": "Nodes, Python & Scripting",
+      "owned_unit": "tests/python",
+      "owned_paths_sample": [
+        "tests/python",
+        "tests/python/assets",
+        "tests/python/assets/remote_library",
+        "tests/python/modeling/modifiers",
+        "tests/python/modules"
+      ],
+      "total_files": 341,
+      "native_source_files": 0,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    },
+    {
+      "id": "T100",
+      "division": "Build, Test & Third-Party",
+      "owned_unit": "tests/utils",
+      "owned_paths_sample": [
+        "tests/utils"
+      ],
+      "total_files": 6,
+      "native_source_files": 0,
+      "status": "not_started",
+      "rust_deliverables": [],
+      "target_staffing": {
+        "team_leader": 1,
+        "specialist_agents": 10
+      },
+      "agents_running_now": 0
+    }
+  ]
+}

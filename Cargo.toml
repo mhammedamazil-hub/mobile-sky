@@ -1,0 +1,15 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/blender-math",
+    "crates/blender-version",
+]
+
+[workspace.package]
+edition = "2021"
+license = "GPL-2.0-or-later"
+rust-version = "1.85"
+
+# This workspace is the Project Blender-Rust migration target. See
+# docs/ARCHITECTURE.md and migration-registry/ for verified status.
+# Nothing here is a complete Blender replacement yet.

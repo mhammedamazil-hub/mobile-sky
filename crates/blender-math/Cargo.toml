@@ -1,0 +1,13 @@
+[package]
+name = "blender-math"
+version = "0.1.0"
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+description = "Native Rust port of the first verified Blender BLI math leaves (vectors, quaternions, matrices, color). GPL-2.0-or-later, like the upstream Blender sources it ports."
+keywords = ["blender", "math", "vector", "color"]
+categories = ["mathematics"]
+
+# Intentionally dependency-free: these BLI leaves are pure functions and
+# must stay portable and auditable. See docs/ARCHITECTURE.md.
+[dependencies]

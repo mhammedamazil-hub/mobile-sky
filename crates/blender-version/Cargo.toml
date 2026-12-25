@@ -1,0 +1,9 @@
+[package]
+name = "blender-version"
+version = "0.1.0"
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+description = "Native Rust port of Blender's version constants and version-string formatting (BKE_blender_version.h / blender.cc). GPL-2.0-or-later, like upstream."
+keywords = ["blender", "version"]
+[dependencies]
