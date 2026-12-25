@@ -10,33 +10,48 @@ permissions:
 
 jobs:
   build:
-    # The skysurf/ tree was deleted from this repo (see base commit
-    # "Delete skysurf directory"); skip gracefully until/unless it returns.
-    if: ${{ hashFiles('skysurf/gradlew') != '' }}
     runs-on: ubuntu-latest
     steps:
       - name: Check out repo
         uses: actions/checkout@v4
 
+      # The skysurf/ tree was deleted from this repo (see base commit
+      # "Delete skysurf directory"), so every step below is gated on it
+      # actually being present. Remove the gate if skysurf/ returns for good.
+      # (hashFiles() is not valid in a job-level `if:`, hence this step.)
+      - name: Check whether skysurf/ is present
+        id: gate
+        run: |
+          if [ -f skysurf/gradlew ]; then
+            echo "present=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "present=false" >> "$GITHUB_OUTPUT"
+            echo "skysurf/ not present — skipping APK build." >> "$GITHUB_STEP_SUMMARY"
+          fi
+
       - name: Set up JDK 17
+        if: steps.gate.outputs.present == 'true'
         uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: '17'
 
       - name: Install Android SDK packages
+        if: steps.gate.outputs.present == 'true'
         run: |
           SDKMANAGER="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
           yes | "$SDKMANAGER" --licenses >/dev/null 2>&1 || true
           "$SDKMANAGER" "platforms;android-35" "build-tools;35.0.0"
 
       - name: Build demo APK
+        if: steps.gate.outputs.present == 'true'
         working-directory: skysurf
         run: |
           chmod +x gradlew
           ./gradlew assembleDemo --stacktrace
 
       - name: Upload APK artifact
+        if: steps.gate.outputs.present == 'true'
         uses: actions/upload-artifact@v4
         with:
           name: skysurf-demo.apk
