@@ -1,16 +1,85 @@
-name: ci
-on: [push, workflow_dispatch]
+name: CI
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  CARGO_TERM_COLOR: always
+  CARGO_INCREMENTAL: 0
+  RUST_BACKTRACE: 1
+
 jobs:
-  check:
-    runs-on: ubuntu-latest
+  rust:
+    name: Rust (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
     defaults:
       run:
+        shell: bash
         working-directory: rust
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macos-latest, windows-latest]
+
     steps:
       - uses: actions/checkout@v4
-      - uses: dtolnay/rust-toolchain@stable
+
+      - name: Install Rust toolchain
+        uses: dtolnay/rust-toolchain@stable
         with:
           components: clippy
-      - run: cargo build --workspace
-      - run: cargo test --workspace
-      - run: cargo clippy --workspace --all-targets -- -D warnings
+
+      - name: Cache cargo
+        uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: rust
+          key: ${{ matrix.os }}
+
+      - name: Prepare log directory
+        run: mkdir -p "$RUNNER_TEMP/ci-logs"
+
+      - name: Generate Cargo.lock if it is not committed
+        run: |
+          set -o pipefail
+          if [ ! -f Cargo.lock ]; then
+            cargo generate-lockfile 2>&1 | tee "$RUNNER_TEMP/ci-logs/00-lockfile.log"
+          else
+            echo "Cargo.lock present" | tee "$RUNNER_TEMP/ci-logs/00-lockfile.log"
+          fi
+
+      - name: Upload generated Cargo.lock
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: cargo-lock-${{ matrix.os }}
+          path: rust/Cargo.lock
+          if-no-files-found: ignore
+
+      - name: Build
+        run: |
+          set -o pipefail
+          cargo build --workspace --all-targets 2>&1 | tee "$RUNNER_TEMP/ci-logs/01-build.log"
+
+      - name: Test
+        run: |
+          set -o pipefail
+          cargo test --workspace 2>&1 | tee "$RUNNER_TEMP/ci-logs/02-test.log"
+
+      - name: Clippy
+        run: |
+          set -o pipefail
+          cargo clippy --workspace --all-targets -- -D warnings 2>&1 | tee "$RUNNER_TEMP/ci-logs/03-clippy.log"
+
+      - name: Upload logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ci-logs-${{ matrix.os }}
+          path: ${{ runner.temp }}/ci-logs
+          if-no-files-found: warn
