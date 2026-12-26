@@ -70,7 +70,7 @@ jobs:
       - name: Test
         run: |
           set -o pipefail
-          cargo test --workspace 2>&1 | tee "$RUNNER_TEMP/ci-logs/02-test.log"
+          cargo test --workspace --no-fail-fast 2>&1 | tee "$RUNNER_TEMP/ci-logs/02-test.log"
 
       - name: Clippy
         run: |

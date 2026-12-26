@@ -496,10 +496,21 @@ impl Store {
         Ok(())
     }
 
-    /// Hard-delete a memory (DB-06). The FTS trigger removes its index entry.
+    /// Hard-delete a memory and everything it superseded (DB-06). Older facts
+    /// that were replaced by it are removed too, so forgetting a fact leaves no
+    /// trace of it. The recursive CTE walks the whole supersession chain in one
+    /// statement, which keeps the foreign key `superseded_by` satisfied. The
+    /// FTS triggers remove the index entries.
     pub fn forget_memory(&self, id: MemoryId) -> Result<()> {
-        self.conn
-            .execute("DELETE FROM memory WHERE id=?1", params![id.to_string()])?;
+        self.conn.execute(
+            "WITH RECURSIVE chain(id) AS (
+                 SELECT id FROM memory WHERE id = ?1
+                 UNION
+                 SELECT m.id FROM memory m JOIN chain c ON m.superseded_by = c.id
+             )
+             DELETE FROM memory WHERE id IN (SELECT id FROM chain)",
+            params![id.to_string()],
+        )?;
         Ok(())
     }
 
@@ -1034,6 +1045,8 @@ mod tests {
         assert_eq!(hits[0].fact, "uses helix");
         s.forget_memory(new.id).unwrap();
         assert!(s.search_memory("helix", None, 10).unwrap().is_empty());
+        // Forgetting the newer fact also erases the older one it replaced.
+        assert!(s.search_memory("vim", None, 10).unwrap().is_empty());
     }
 
     #[test]
