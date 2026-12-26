@@ -1,0 +1,13 @@
+[package]
+name = "caius-policy"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Permissions, risk rules and shell command classification for Caius."
+
+[dependencies]
+caius-types.workspace = true
+serde.workspace = true
+
+[dev-dependencies]
+serde_json.workspace = true

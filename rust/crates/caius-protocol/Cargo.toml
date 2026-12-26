@@ -1,0 +1,12 @@
+[package]
+name = "caius-protocol"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Client <-> daemon message protocol for Caius."
+
+[dependencies]
+caius-types.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+uuid.workspace = true
