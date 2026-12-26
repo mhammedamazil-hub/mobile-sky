@@ -3,6 +3,7 @@ name = "caius-types"
 version.workspace = true
 edition.workspace = true
 license.workspace = true
+rust-version.workspace = true
 description = "Shared data types for Caius (no I/O)."
 
 [dependencies]

@@ -120,7 +120,8 @@ impl Store {
         let base = self
             .conn
             .path()
-            .filter(|p| !p.as_os_str().is_empty())
+            // rusqlite reports the file name as `&str`; in-memory is "".
+            .filter(|p| !p.is_empty())
             .map(PathBuf::from)
             .unwrap_or_else(|| PathBuf::from("caius.db"));
         let backup_path = base.with_extension(format!("{}.bak", Utc::now().format("%Y%m%d%H%M%S%f")));

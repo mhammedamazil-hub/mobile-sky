@@ -15,14 +15,11 @@ members = [
 version = "0.1.0"
 edition = "2021"
 license = "MIT"
-authors = ["Caius contributors"]
-repository = "https://github.com/example/caius"
 rust-version = "1.80"
 
 [workspace.dependencies]
 # Internal crates
 caius-types = { path = "crates/caius-types" }
-caius-protocol = { path = "crates/caius-protocol" }
 caius-store = { path = "crates/caius-store" }
 caius-policy = { path = "crates/caius-policy" }
 caius-provider = { path = "crates/caius-provider" }
@@ -30,15 +27,9 @@ caius-tools = { path = "crates/caius-tools" }
 caius-agent = { path = "crates/caius-agent" }
 # Async
 tokio = { version = "1", features = ["full"] }
-tokio-stream = "0.1"
-futures = "0.3"
 futures-util = "0.3"
-# Web / IPC
-axum = "0.7"
-tower = "0.5"
 # HTTP client
 reqwest = { version = "0.12", default-features = false, features = ["rustls-tls", "json", "stream"] }
-eventsource-stream = "0.2"
 # Serialization
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
@@ -48,26 +39,13 @@ rusqlite = { version = "0.31", features = ["bundled", "backup"] }
 # Errors
 thiserror = "1"
 anyhow = "1"
-# Logging
-tracing = "0.1"
-tracing-subscriber = { version = "0.3", features = ["env-filter", "fmt"] }
 # CLI
 clap = { version = "4", features = ["derive", "env"] }
-ratatui = "0.28"
-crossterm = "0.28"
-# MCP-free utilities
 async-trait = "0.1"
 uuid = { version = "1", features = ["v4", "serde"] }
-rand = "0.8"
-similar = "2"
-ignore = "0.4"
-walkdir = "2"
 directories = "5"
 chrono = { version = "0.4", features = ["serde"] }
-regex = "1"
 blake3 = "1"
-strum = { version = "0.26", features = ["derive"] }
-strum_macros = "0.26"
 
 [profile.release]
 opt-level = 3

@@ -3,6 +3,7 @@ name = "caius-policy"
 version.workspace = true
 edition.workspace = true
 license.workspace = true
+rust-version.workspace = true
 description = "Permissions, risk rules and shell command classification for Caius."
 
 [dependencies]

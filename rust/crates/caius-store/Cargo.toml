@@ -3,6 +3,7 @@ name = "caius-store"
 version.workspace = true
 edition.workspace = true
 license.workspace = true
+rust-version.workspace = true
 description = "SQLite storage, migrations and full-text search for Caius."
 
 [dependencies]
