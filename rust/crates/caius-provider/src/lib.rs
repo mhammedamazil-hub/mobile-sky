@@ -496,7 +496,7 @@ impl LineParser for OpenAiParser {
             for call in calls {
                 let index = call.get("index").and_then(Value::as_u64).unwrap_or(0);
                 let func = call.get("function");
-                if !self.tools.contains_key(&index) {
+                if let std::collections::btree_map::Entry::Vacant(slot) = self.tools.entry(index) {
                     let id = call
                         .get("id")
                         .and_then(Value::as_str)
@@ -507,7 +507,7 @@ impl LineParser for OpenAiParser {
                         .and_then(Value::as_str)
                         .unwrap_or("")
                         .to_string();
-                    self.tools.insert(index, id.clone());
+                    slot.insert(id.clone());
                     out.push(ModelEvent::ToolCallStart { id, name });
                 }
                 let args = func.and_then(|f| f.get("arguments")).and_then(Value::as_str);
