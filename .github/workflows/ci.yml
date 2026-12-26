@@ -8,6 +8,7 @@ on:
 
 permissions:
   contents: read
+  checks: write
 
 env:
   CARGO_TERM_COLOR: always
@@ -83,3 +84,41 @@ jobs:
           name: ci-logs-${{ matrix.os }}
           path: ${{ runner.temp }}/ci-logs
           if-no-files-found: warn
+
+      - name: Publish logs as a readable check run
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OS_NAME: ${{ matrix.os }}
+        run: |
+          python3 - <<'PY'
+          import glob, json, os, subprocess
+          logdir = os.path.join(os.environ["RUNNER_TEMP"], "ci-logs")
+          parts = []
+          for path in sorted(glob.glob(os.path.join(logdir, "*.log"))):
+              with open(path, encoding="utf-8", errors="replace") as f:
+                  text = f.read()
+              tail = text[-12000:]
+              parts.append(f"===== {os.path.basename(path)} (last {len(tail)} chars) =====\n{tail}")
+          body = "\n\n".join(parts) or "no logs were captured"
+          body = body[-60000:]
+          repo = os.environ["GITHUB_REPOSITORY"]
+          payload = {
+              "name": f"CI logs ({os.environ['OS_NAME']})",
+              "head_sha": os.environ["GITHUB_SHA"],
+              "status": "completed",
+              "conclusion": "neutral",
+              "output": {
+                  "title": f"CI logs for {os.environ['OS_NAME']}",
+                  "summary": "Tail of each step log. Read via the checks API.",
+                  "text": body,
+              },
+          }
+          with open(os.path.join(logdir, "check-run.json"), "w") as f:
+              json.dump(payload, f)
+          subprocess.run(
+              ["gh", "api", "-X", "POST", f"repos/{repo}/check-runs", "--input",
+               os.path.join(logdir, "check-run.json")],
+              check=False,
+          )
+          PY

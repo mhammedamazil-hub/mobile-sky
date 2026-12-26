@@ -20,6 +20,14 @@ repository = "https://github.com/example/caius"
 rust-version = "1.80"
 
 [workspace.dependencies]
+# Internal crates
+caius-types = { path = "crates/caius-types" }
+caius-protocol = { path = "crates/caius-protocol" }
+caius-store = { path = "crates/caius-store" }
+caius-policy = { path = "crates/caius-policy" }
+caius-provider = { path = "crates/caius-provider" }
+caius-tools = { path = "crates/caius-tools" }
+caius-agent = { path = "crates/caius-agent" }
 # Async
 tokio = { version = "1", features = ["full"] }
 tokio-stream = "0.1"
