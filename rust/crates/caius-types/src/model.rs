@@ -1,6 +1,7 @@
 //! Model-provider data types. The `ModelProvider` *trait* lives in
 //! `caius-provider`; this module holds the plain data passed across it.
 
+use crate::tools::ToolSpec;
 use serde::{Deserialize, Serialize};
 use std::fmt;
 
@@ -20,7 +21,7 @@ impl fmt::Display for ProviderKind {
             ProviderKind::OpenAiCompatible => "openai_compatible",
             ProviderKind::Ollama => "ollama",
         };
-        write!(f, "{}", s)
+        write!(f, "{s}")
     }
 }
 

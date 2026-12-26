@@ -324,7 +324,7 @@ impl Tool for Search {
                 } else if let Ok(text) = fs::read_to_string(&p) {
                     for (i, line) in text.lines().enumerate() {
                         if line.contains(query) {
-                            let rel = p.strip_prefix(ws.root()).unwrap_or(&p);
+                            let rel = p.strip_prefix(ws.root()).unwrap_or(p.as_path());
                             hits.push(format!("{}:{}: {}", rel.display(), i + 1, line.trim()));
                             if hits.len() >= 200 {
                                 break;
@@ -339,7 +339,8 @@ impl Tool for Search {
         }
         hits.sort();
         let (out, truncated) = truncate_inline(&hits.join("\n"));
-        let mut r = ToolResult::ok(if out.is_empty() { "no matches".into() } else { out });
+        let body: String = if out.is_empty() { "no matches".to_string() } else { out };
+        let mut r = ToolResult::ok(body);
         r.truncated = truncated;
         Ok(r)
     }
@@ -440,8 +441,42 @@ impl Tool for EditFile {
 pub struct RunCommand;
 
 /// Environment variables passed to child processes. Everything else (including
-/// provider API keys) is removed.
-const ENV_ALLOWLIST: &[&str] = &["PATH", "HOME", "LANG", "LC_ALL", "TERM", "USER", "CARGO_HOME", "RUSTUP_HOME"];
+/// provider API keys) is removed. The Windows entries are needed for `cmd` and
+/// for most programs to start; they are harmless on other platforms.
+const ENV_ALLOWLIST: &[&str] = &[
+    "PATH",
+    "HOME",
+    "LANG",
+    "LC_ALL",
+    "TERM",
+    "USER",
+    "CARGO_HOME",
+    "RUSTUP_HOME",
+    "SYSTEMROOT",
+    "COMSPEC",
+    "PATHEXT",
+    "TEMP",
+    "TMP",
+    "USERPROFILE",
+];
+
+/// Build the platform shell invocation for one command line.
+fn shell_command(command: &str) -> tokio::process::Command {
+    #[cfg(windows)]
+    let mut cmd = {
+        let mut c = tokio::process::Command::new("cmd");
+        c.arg("/C").arg(command);
+        c
+    };
+    #[cfg(not(windows))]
+    let mut cmd = {
+        let mut c = tokio::process::Command::new("sh");
+        c.arg("-c").arg(command);
+        c
+    };
+    cmd.kill_on_drop(true);
+    cmd
+}
 
 #[async_trait]
 impl Tool for RunCommand {
@@ -474,13 +509,10 @@ impl Tool for RunCommand {
     async fn run(&self, ws: &Workspace, args: Value) -> Result<ToolResult, ToolError> {
         let command = str_arg(&args, "command")?;
         let secs = args.get("timeout_secs").and_then(Value::as_u64).unwrap_or(120).clamp(1, 600);
-        let mut cmd = tokio::process::Command::new("sh");
-        cmd.arg("-c")
-            .arg(command)
-            .current_dir(ws.root())
+        let mut cmd = shell_command(command);
+        cmd.current_dir(ws.root())
             .env_clear()
-            .stdin(std::process::Stdio::null())
-            .kill_on_drop(true);
+            .stdin(std::process::Stdio::null());
         for key in ENV_ALLOWLIST {
             if let Ok(v) = std::env::var(key) {
                 cmd.env(key, v);

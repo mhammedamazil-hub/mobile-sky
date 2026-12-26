@@ -85,6 +85,6 @@ impl fmt::Display for DeviceScope {
             DeviceScope::Run => "run",
             DeviceScope::Admin => "admin",
         };
-        write!(f, "{}", s)
+        write!(f, "{s}")
     }
 }

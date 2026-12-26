@@ -94,14 +94,17 @@ jobs:
           python3 - <<'PY'
           import glob, json, os, subprocess
           logdir = os.path.join(os.environ["RUNNER_TEMP"], "ci-logs")
+          import re
+          ansi = re.compile(r"\x1b\[[0-9;?]*[ -/]*[@-~]")
           parts = []
           for path in sorted(glob.glob(os.path.join(logdir, "*.log"))):
               with open(path, encoding="utf-8", errors="replace") as f:
-                  text = f.read()
-              tail = text[-12000:]
-              parts.append(f"===== {os.path.basename(path)} (last {len(tail)} chars) =====\n{tail}")
+                  text = ansi.sub("", f.read())
+              if len(text) > 14000:
+                  text = text[:4000] + "\n[... middle of log omitted ...]\n" + text[-10000:]
+              parts.append(f"===== {os.path.basename(path)} =====\n{text}")
           body = "\n\n".join(parts) or "no logs were captured"
-          body = body[-60000:]
+          body = body[:65000]
           repo = os.environ["GITHUB_REPOSITORY"]
           payload = {
               "name": f"CI logs ({os.environ['OS_NAME']})",

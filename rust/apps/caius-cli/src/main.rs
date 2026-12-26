@@ -68,7 +68,7 @@ struct ChatArgs {
 
 // ---- Config -----------------------------------------------------------------
 
-#[derive(Debug, Clone, Serialize, Deserialize)]
+#[derive(Debug, Clone, Default, Serialize, Deserialize)]
 #[serde(default)]
 struct Config {
     provider: ProviderSection,
@@ -101,16 +101,6 @@ struct PermSection {
 #[serde(default)]
 struct WorkspaceSection {
     root: Option<PathBuf>,
-}
-
-impl Default for Config {
-    fn default() -> Self {
-        Self {
-            provider: ProviderSection::default(),
-            permissions: PermSection::default(),
-            workspace: WorkspaceSection::default(),
-        }
-    }
 }
 
 impl Default for ProviderSection {

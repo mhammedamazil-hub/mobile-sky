@@ -7,7 +7,3 @@ description = "Permissions, risk rules and shell command classification for Caiu
 
 [dependencies]
 caius-types.workspace = true
-serde.workspace = true
-
-[dev-dependencies]
-serde_json.workspace = true

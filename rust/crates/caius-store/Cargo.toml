@@ -7,8 +7,6 @@ description = "SQLite storage, migrations and full-text search for Caius."
 
 [dependencies]
 caius-types.workspace = true
-serde.workspace = true
-serde_json.workspace = true
 chrono.workspace = true
 rusqlite.workspace = true
 directories.workspace = true

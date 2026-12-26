@@ -2,6 +2,7 @@
 //! result envelope shared between the agent, the tools, the policy engine and
 //! the client protocol.
 
+use crate::ids::CallId;
 use serde::{Deserialize, Serialize};
 use std::fmt;
 
@@ -28,7 +29,7 @@ impl fmt::Display for Risk {
             Risk::Outbound => "outbound",
             Risk::Secret => "secret",
         };
-        write!(f, "{}", s)
+        write!(f, "{s}")
     }
 }
 

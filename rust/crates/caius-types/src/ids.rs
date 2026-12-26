@@ -94,7 +94,7 @@ mod tests {
     fn id_roundtrip_json() {
         let id = SessionId::new();
         let json = serde_json::to_string(&id).unwrap();
-        assert_eq!(json, format!("\"{}\"", id));
+        assert_eq!(json, format!("\"{id}\""));
         let back: SessionId = serde_json::from_str(&json).unwrap();
         assert_eq!(id, back);
     }
