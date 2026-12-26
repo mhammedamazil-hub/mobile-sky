@@ -1,0 +1,131 @@
+{
+  "machine": {
+    "cores": 2
+  },
+  "profiles": {
+    "360p": {
+      "resolution": [
+        640,
+        360
+      ],
+      "fps": 30,
+      "seconds": 15,
+      "size_mb": 1.61,
+      "A_full_decode": {
+        "frames": 450,
+        "seconds": 0.25,
+        "fps": 1822.4
+      },
+      "B_frame_extract": {
+        "images": 8,
+        "seconds": 0.17,
+        "fps_equiv": 2615.0
+      },
+      "C_scene_scan": {
+        "frames": 450,
+        "seconds": 0.37,
+        "fps": 1230.1
+      },
+      "D_ffmpeg_scene": {
+        "seconds": 0.16,
+        "fps_equiv": 2778.7
+      }
+    },
+    "1080p": {
+      "resolution": [
+        1920,
+        1080
+      ],
+      "fps": 30,
+      "seconds": 15,
+      "size_mb": 10.24,
+      "A_full_decode": {
+        "frames": 450,
+        "seconds": 1.68,
+        "fps": 268.4
+      },
+      "B_frame_extract": {
+        "images": 8,
+        "seconds": 1.04,
+        "fps_equiv": 434.4
+      },
+      "C_scene_scan": {
+        "frames": 450,
+        "seconds": 1.97,
+        "fps": 228.5
+      },
+      "D_ffmpeg_scene": {
+        "seconds": 1.01,
+        "fps_equiv": 447.6
+      }
+    },
+    "2160p": {
+      "resolution": [
+        3840,
+        2160
+      ],
+      "fps": 30,
+      "seconds": 8,
+      "size_mb": 19.86,
+      "A_full_decode": {
+        "frames": 240,
+        "seconds": 4.44,
+        "fps": 54.1
+      },
+      "B_frame_extract": {
+        "images": 4,
+        "seconds": 2.64,
+        "fps_equiv": 90.9
+      },
+      "C_scene_scan": {
+        "frames": 240,
+        "seconds": 5.17,
+        "fps": 46.5
+      },
+      "D_ffmpeg_scene": {
+        "seconds": 2.37,
+        "fps_equiv": 101.3
+      }
+    }
+  },
+  "film_reference": {
+    "title": "Interstellar (2014)",
+    "runtime_min": 169.0,
+    "fps": 23.976023976023978,
+    "bluray_1080p_gib": 30.0,
+    "uhd_2160p_gib": 85.0
+  },
+  "projection": {
+    "frames": 243117,
+    "runtime_s": 10140.0,
+    "stages_minutes": {
+      "360p": {
+        "full_decode": 2.2,
+        "scene_scan": 3.3,
+        "frame_extract_1_per_2s": 1.9,
+        "ffmpeg_scene_pass": 1.8
+      },
+      "1080p": {
+        "full_decode": 15.1,
+        "scene_scan": 17.7,
+        "frame_extract_1_per_2s": 11.7,
+        "ffmpeg_scene_pass": 11.4
+      },
+      "2160p": {
+        "full_decode": 74.9,
+        "scene_scan": 87.1,
+        "frame_extract_1_per_2s": 55.8,
+        "ffmpeg_scene_pass": 50.1
+      }
+    }
+  },
+  "storage_model": {
+    "source_uhd_gib": 85.0,
+    "source_bluray_gib": 30.0,
+    "stills_1080p_jpeg_q2_count": 5070,
+    "stills_1080p_jpeg_q2_gib": 1.04,
+    "stills_1080p_png_gib": 9.44,
+    "every_frame_1080p_png_gib": 452.8,
+    "every_frame_1080p_raw_rgb_gib": 1408.5
+  }
+}

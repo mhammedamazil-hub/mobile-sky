@@ -1,0 +1,12 @@
+# Large media never goes into git.
+media/
+frames/
+work/
+*.mp4
+*.mkv
+*.m4v
+*.mov
+!media/input/.gitkeep
+.venv/
+__pycache__/
+*.pyc

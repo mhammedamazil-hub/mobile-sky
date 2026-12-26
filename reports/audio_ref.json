@@ -1,0 +1,72 @@
+{
+  "source": "media/input/big_buck_bunny_CC-BY.mp4",
+  "audio_streams": 1,
+  "streams": [
+    {
+      "map": "0:a:0",
+      "index": 0,
+      "codec": "aac",
+      "profile": "LC",
+      "sample_rate": 22050,
+      "channels": 2,
+      "layout": "stereo",
+      "bit_rate": 65075,
+      "language": "eng",
+      "title": null,
+      "r128": {
+        "integrated_lufs": -25.8,
+        "loudness_range_lu": 18.1,
+        "true_peak_dbfs": -4.1
+      },
+      "silence": [
+        {
+          "start_s": 43.653605,
+          "end_s": 44.823356
+        },
+        {
+          "start_s": 53.044263,
+          "end_s": 54.60839
+        },
+        {
+          "start_s": 54.64644,
+          "end_s": 55.276871
+        }
+      ],
+      "pcm": {
+        "decoded_seconds": 60.14,
+        "sample_rate": 22050,
+        "layout": "stereo",
+        "channels": 2,
+        "rms_dbfs_per_channel": [
+          -30.11,
+          -29.77
+        ],
+        "peak_dbfs_per_channel": [
+          -4.3,
+          -4.3
+        ],
+        "dc_offset": [
+          1e-05,
+          1e-05
+        ],
+        "clipped_samples": 0,
+        "inter_channel_correlation": 0.5138,
+        "mono_compat_side_vs_mid_db": -4.93,
+        "spectral_centroid_hz": 564.3,
+        "band_energy_pct": {
+          "sub_20_60": 2.12,
+          "bass_60_250": 54.99,
+          "lowmid_250_500": 17.48,
+          "mid_500_2k": 17.31,
+          "himid_2k_6k": 7.61,
+          "high_6k_20k": 0.4
+        },
+        "spectral_flatness": 0.04123
+      },
+      "images": [
+        "/home/user/Try/reports/audio/audio_ref_stream0_wave.png",
+        "/home/user/Try/reports/audio/audio_ref_stream0_spectrum.png"
+      ]
+    }
+  ]
+}

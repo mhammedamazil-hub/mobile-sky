@@ -1,0 +1,658 @@
+{
+  "reference_asset": {
+    "path": "media/input/big_buck_bunny_CC-BY.mp4",
+    "size_bytes": 5510872,
+    "size_mb": 5.511,
+    "size_gib": 0.0051,
+    "sha256": "543a4ad9fef4c9e0004ec9482cb7225c2574b0f889291e8270b1c4d61dbc1ab8",
+    "md5": "f13004eed4251c602bbe15737e8a1ecb"
+  },
+  "container": {
+    "format_names": "mov,mp4,m4a,3gp,3g2,mj2",
+    "format_long": "QuickTime / MOV",
+    "duration_s": 60.095,
+    "bit_rate": 733621,
+    "start_time": 0,
+    "nb_streams": 4,
+    "metadata": {
+      "major_brand": "mp42",
+      "minor_version": "1",
+      "compatible_brands": "mp42avc1",
+      "creation_time": "2010-02-09T01:55:39.000000Z"
+    },
+    "chapters": []
+  },
+  "streams": [
+    {
+      "index": 0,
+      "type": "audio",
+      "stream_id": 1,
+      "codec": "aac",
+      "codec_long": "AAC (Advanced Audio Coding)",
+      "profile": "LC",
+      "level": -99,
+      "time_base": "1/22050",
+      "start_time": 0,
+      "duration_ts": 1325095,
+      "avg_rate": null,
+      "base_rate": null,
+      "bit_rate": 65075,
+      "frames_declared": 1295,
+      "disposition": "1",
+      "metadata": {
+        "creation_time": "2010-02-09T01:55:39.000000Z",
+        "language": "eng",
+        "handler_name": "Apple Sound Media Handler"
+      },
+      "sample_rate": 22050,
+      "channels": 2,
+      "layout": "stereo",
+      "format": "<av.AudioFormat fltp>"
+    },
+    {
+      "index": 1,
+      "type": "video",
+      "stream_id": 2,
+      "codec": "h264",
+      "codec_long": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+      "profile": "Constrained Baseline",
+      "level": 30,
+      "time_base": "1/600",
+      "start_time": 0,
+      "duration_ts": 36057,
+      "avg_rate": "8842/369",
+      "base_rate": "24",
+      "bit_rate": 612177,
+      "frames_declared": 1440,
+      "disposition": "1",
+      "metadata": {
+        "creation_time": "2010-02-09T01:55:39.000000Z",
+        "language": "eng",
+        "handler_name": "Apple Video Media Handler"
+      },
+      "width": 640,
+      "height": 360,
+      "coded_width": 0,
+      "coded_height": 0,
+      "pix_fmt": "yuv420p",
+      "sample_aspect_ratio": "",
+      "display_aspect_ratio": "640:360",
+      "color_range": 1,
+      "colorspace": 6,
+      "color_primaries": 6,
+      "color_trc": 1,
+      "has_b_frames": false,
+      "gop_size": null,
+      "extradata_bytes": 36
+    },
+    {
+      "index": 2,
+      "type": "data",
+      "stream_id": 3,
+      "codec": null,
+      "codec_long": null,
+      "profile": null,
+      "level": null,
+      "time_base": "1/90000",
+      "start_time": 0,
+      "duration_ts": 5408550,
+      "avg_rate": null,
+      "base_rate": null,
+      "bit_rate": null,
+      "frames_declared": 1440,
+      "disposition": "0",
+      "metadata": {
+        "creation_time": "2010-02-09T01:55:39.000000Z",
+        "language": "eng",
+        "handler_name": "hint media handler",
+        "name": "Hinted Video Track"
+      }
+    },
+    {
+      "index": 3,
+      "type": "data",
+      "stream_id": 4,
+      "codec": null,
+      "codec_long": null,
+      "profile": null,
+      "level": null,
+      "time_base": "1/22050",
+      "start_time": 0,
+      "duration_ts": 1325095,
+      "avg_rate": null,
+      "base_rate": null,
+      "bit_rate": null,
+      "frames_declared": 648,
+      "disposition": "0",
+      "metadata": {
+        "creation_time": "2010-02-09T01:55:39.000000Z",
+        "language": "eng",
+        "handler_name": "hint media handler",
+        "name": "Hinted Sound Track"
+      }
+    }
+  ],
+  "packets": {
+    "packets": 1440,
+    "keyframes": 23,
+    "packet_types": {
+      "keyframe": 23,
+      "delta": 1417
+    },
+    "gop_seconds": {
+      "count": 22,
+      "min": 2.667,
+      "median": 2.667,
+      "mean": 2.667,
+      "max": 2.667,
+      "stdev": 0.0
+    },
+    "demux_rate_pkts_per_s": 132976.6
+  },
+  "decode": {
+    "decoded_frames": 1440,
+    "decode_seconds": 0.64,
+    "decode_fps": 2264.1,
+    "realtime_factor": 94.49,
+    "first_pts_s": 0.0,
+    "last_pts_s": 59.9583
+  },
+  "scenes": {
+    "counts": {
+      "boundaries": 9,
+      "shots": 10,
+      "ffmpeg_scene_hits": 6,
+      "mafd_hits": 8,
+      "black_intervals": 1
+    },
+    "shot_duration_stats": {
+      "mean": 6.01,
+      "median": 4.506,
+      "min": 0.042,
+      "max": 14.542
+    },
+    "transition_types": {
+      "dissolve / ramp": 1,
+      "hard cut": 8
+    },
+    "black_intervals": [
+      {
+        "black_start": 0.0416667,
+        "black_end": 0.5,
+        "black_duration": 0.458333
+      }
+    ]
+  },
+  "shots": [
+    {
+      "shot": 1,
+      "start_s": 0.0,
+      "end_s": 0.042,
+      "start_tc": "00:00:00.000",
+      "end_tc": "00:00:00.042",
+      "duration_s": 0.042,
+      "frames_est": 1,
+      "lighting": {
+        "luma_mean": 63.11,
+        "luma_std_across_shot": 63.11,
+        "contrast_within_frame": 27.32,
+        "key_exposure": "normal"
+      },
+      "color": {
+        "mean_rgb": [
+          61.5,
+          67.5,
+          44.9
+        ],
+        "saturation": 0.167,
+        "warmth_r_minus_b": 16.5,
+        "cast": "warm/amber"
+      },
+      "transition_in": "opening"
+    },
+    {
+      "shot": 2,
+      "start_s": 0.042,
+      "end_s": 11.875,
+      "start_tc": "00:00:00.042",
+      "end_tc": "00:00:11.875",
+      "duration_s": 11.833,
+      "frames_est": 284,
+      "lighting": {
+        "luma_mean": 172.37,
+        "luma_std_across_shot": 51.14,
+        "contrast_within_frame": 39.44,
+        "key_exposure": "high-key / bright"
+      },
+      "color": {
+        "mean_rgb": [
+          177.0,
+          173.1,
+          156.3
+        ],
+        "saturation": 0.119,
+        "warmth_r_minus_b": 20.7,
+        "cast": "warm/amber"
+      },
+      "transition_in": "hard cut"
+    },
+    {
+      "shot": 3,
+      "start_s": 11.875,
+      "end_s": 15.75,
+      "start_tc": "00:00:11.875",
+      "end_tc": "00:00:15.750",
+      "duration_s": 3.875,
+      "frames_est": 93,
+      "lighting": {
+        "luma_mean": 134.83,
+        "luma_std_across_shot": 0.1,
+        "contrast_within_frame": 53.35,
+        "key_exposure": "normal"
+      },
+      "color": {
+        "mean_rgb": [
+          144.1,
+          138.7,
+          90.7
+        ],
+        "saturation": 0.37,
+        "warmth_r_minus_b": 53.4,
+        "cast": "warm/amber"
+      },
+      "transition_in": "hard cut"
+    },
+    {
+      "shot": 4,
+      "start_s": 15.75,
+      "end_s": 18.042,
+      "start_tc": "00:00:15.750",
+      "end_tc": "00:00:18.042",
+      "duration_s": 2.292,
+      "frames_est": 55,
+      "lighting": {
+        "luma_mean": 167.74,
+        "luma_std_across_shot": 1.69,
+        "contrast_within_frame": 42.31,
+        "key_exposure": "high-key / bright"
+      },
+      "color": {
+        "mean_rgb": [
+          167.2,
+          165.4,
+          181.2
+        ],
+        "saturation": 0.087,
+        "warmth_r_minus_b": -13.9,
+        "cast": "cool/teal"
+      },
+      "transition_in": "hard cut"
+    },
+    {
+      "shot": 5,
+      "start_s": 18.042,
+      "end_s": 23.042,
+      "start_tc": "00:00:18.042",
+      "end_tc": "00:00:23.042",
+      "duration_s": 5.0,
+      "frames_est": 120,
+      "lighting": {
+        "luma_mean": 174.34,
+        "luma_std_across_shot": 6.73,
+        "contrast_within_frame": 39.57,
+        "key_exposure": "high-key / bright"
+      },
+      "color": {
+        "mean_rgb": [
+          173.4,
+          172.3,
+          187.5
+        ],
+        "saturation": 0.081,
+        "warmth_r_minus_b": -14.1,
+        "cast": "cool/teal"
+      },
+      "transition_in": "hard cut"
+    },
+    {
+      "shot": 6,
+      "start_s": 23.042,
+      "end_s": 32.0,
+      "start_tc": "00:00:23.042",
+      "end_tc": "00:00:32.000",
+      "duration_s": 8.958,
+      "frames_est": 215,
+      "lighting": {
+        "luma_mean": 116.72,
+        "luma_std_across_shot": 7.61,
+        "contrast_within_frame": 44.57,
+        "key_exposure": "normal"
+      },
+      "color": {
+        "mean_rgb": [
+          113.4,
+          125.5,
+          80.5
+        ],
+        "saturation": 0.36,
+        "warmth_r_minus_b": 32.9,
+        "cast": "warm/amber"
+      },
+      "transition_in": "hard cut"
+    },
+    {
+      "shot": 7,
+      "start_s": 32.0,
+      "end_s": 46.542,
+      "start_tc": "00:00:32.000",
+      "end_tc": "00:00:46.542",
+      "duration_s": 14.542,
+      "frames_est": 348,
+      "lighting": {
+        "luma_mean": 82.22,
+        "luma_std_across_shot": 8.85,
+        "contrast_within_frame": 55.08,
+        "key_exposure": "normal"
+      },
+      "color": {
+        "mean_rgb": [
+          75.3,
+          90.2,
+          59.0
+        ],
+        "saturation": 0.343,
+        "warmth_r_minus_b": 16.3,
+        "cast": "warm/amber"
+      },
+      "transition_in": "hard cut"
+    },
+    {
+      "shot": 8,
+      "start_s": 46.542,
+      "end_s": 47.708,
+      "start_tc": "00:00:46.542",
+      "end_tc": "00:00:47.708",
+      "duration_s": 1.167,
+      "frames_est": 28,
+      "lighting": {
+        "luma_mean": 74.81,
+        "luma_std_across_shot": 0.66,
+        "contrast_within_frame": 49.95,
+        "key_exposure": "normal"
+      },
+      "color": {
+        "mean_rgb": [
+          66.5,
+          81.9,
+          59.9
+        ],
+        "saturation": 0.269,
+        "warmth_r_minus_b": 6.7,
+        "cast": "neutral"
+      },
+      "transition_in": "dissolve / ramp"
+    },
+    {
+      "shot": 9,
+      "start_s": 47.708,
+      "end_s": 56.083,
+      "start_tc": "00:00:47.708",
+      "end_tc": "00:00:56.083",
+      "duration_s": 8.375,
+      "frames_est": 201,
+      "lighting": {
+        "luma_mean": 129.83,
+        "luma_std_across_shot": 3.66,
+        "contrast_within_frame": 52.76,
+        "key_exposure": "normal"
+      },
+      "color": {
+        "mean_rgb": [
+          126.9,
+          136.1,
+          105.3
+        ],
+        "saturation": 0.225,
+        "warmth_r_minus_b": 21.6,
+        "cast": "warm/amber"
+      },
+      "transition_in": "hard cut"
+    },
+    {
+      "shot": 10,
+      "start_s": 56.083,
+      "end_s": 60.095,
+      "start_tc": "00:00:56.083",
+      "end_tc": "00:01:00.095",
+      "duration_s": 4.012,
+      "frames_est": 96,
+      "lighting": {
+        "luma_mean": 182.55,
+        "luma_std_across_shot": 1.54,
+        "contrast_within_frame": 22.28,
+        "key_exposure": "high-key / bright"
+      },
+      "color": {
+        "mean_rgb": [
+          163.8,
+          185.1,
+          218.3
+        ],
+        "saturation": 0.25,
+        "warmth_r_minus_b": -54.5,
+        "cast": "cool/teal"
+      },
+      "transition_in": "hard cut"
+    }
+  ],
+  "motion_summary": {
+    "mean_camera_speed_pct_per_s": 2.685,
+    "p95_camera_speed_pct_per_s": 13.006,
+    "max_camera_speed_pct_per_s": 60.0,
+    "mean_abs_zoom_pct_per_s": 2.95,
+    "shake_index_mean": 0.843,
+    "peak_confidence_mean": 0.6593,
+    "discontinuities": 33,
+    "label_share": {
+      "cut / discontinuity": 0.092,
+      "handheld / shake": 0.081,
+      "tracking / pan": 0.209,
+      "whip pan / fast move": 0.081,
+      "locked-off / static": 0.396,
+      "slow drift": 0.014,
+      "pull-back": 0.095,
+      "push-in": 0.033
+    },
+    "direction_share": {
+      "none": 0.579,
+      "down": 0.078,
+      "up": 0.281,
+      "right": 0.006,
+      "diagonal": 0.036,
+      "left": 0.019
+    }
+  },
+  "audio": [
+    {
+      "map": "0:a:0",
+      "index": 0,
+      "codec": "aac",
+      "profile": "LC",
+      "sample_rate": 22050,
+      "channels": 2,
+      "layout": "stereo",
+      "bit_rate": 65075,
+      "language": "eng",
+      "title": null,
+      "r128": {
+        "integrated_lufs": -25.8,
+        "loudness_range_lu": 18.1,
+        "true_peak_dbfs": -4.1
+      },
+      "silence": [
+        {
+          "start_s": 43.653605,
+          "end_s": 44.823356
+        },
+        {
+          "start_s": 53.044263,
+          "end_s": 54.60839
+        },
+        {
+          "start_s": 54.64644,
+          "end_s": 55.276871
+        }
+      ],
+      "pcm": {
+        "decoded_seconds": 60.14,
+        "sample_rate": 22050,
+        "layout": "stereo",
+        "channels": 2,
+        "rms_dbfs_per_channel": [
+          -30.11,
+          -29.77
+        ],
+        "peak_dbfs_per_channel": [
+          -4.3,
+          -4.3
+        ],
+        "dc_offset": [
+          1e-05,
+          1e-05
+        ],
+        "clipped_samples": 0,
+        "inter_channel_correlation": 0.5138,
+        "mono_compat_side_vs_mid_db": -4.93,
+        "spectral_centroid_hz": 564.3,
+        "band_energy_pct": {
+          "sub_20_60": 2.12,
+          "bass_60_250": 54.99,
+          "lowmid_250_500": 17.48,
+          "mid_500_2k": 17.31,
+          "himid_2k_6k": 7.61,
+          "high_6k_20k": 0.4
+        },
+        "spectral_flatness": 0.04123
+      }
+    }
+  ],
+  "bench_profiles": {
+    "360p": {
+      "resolution": [
+        640,
+        360
+      ],
+      "fps": 30,
+      "seconds": 15,
+      "size_mb": 1.61,
+      "A_full_decode": {
+        "frames": 450,
+        "seconds": 0.25,
+        "fps": 1822.4
+      },
+      "B_frame_extract": {
+        "images": 8,
+        "seconds": 0.17,
+        "fps_equiv": 2615.0
+      },
+      "C_scene_scan": {
+        "frames": 450,
+        "seconds": 0.37,
+        "fps": 1230.1
+      },
+      "D_ffmpeg_scene": {
+        "seconds": 0.16,
+        "fps_equiv": 2778.7
+      }
+    },
+    "1080p": {
+      "resolution": [
+        1920,
+        1080
+      ],
+      "fps": 30,
+      "seconds": 15,
+      "size_mb": 10.24,
+      "A_full_decode": {
+        "frames": 450,
+        "seconds": 1.68,
+        "fps": 268.4
+      },
+      "B_frame_extract": {
+        "images": 8,
+        "seconds": 1.04,
+        "fps_equiv": 434.4
+      },
+      "C_scene_scan": {
+        "frames": 450,
+        "seconds": 1.97,
+        "fps": 228.5
+      },
+      "D_ffmpeg_scene": {
+        "seconds": 1.01,
+        "fps_equiv": 447.6
+      }
+    },
+    "2160p": {
+      "resolution": [
+        3840,
+        2160
+      ],
+      "fps": 30,
+      "seconds": 8,
+      "size_mb": 19.86,
+      "A_full_decode": {
+        "frames": 240,
+        "seconds": 4.44,
+        "fps": 54.1
+      },
+      "B_frame_extract": {
+        "images": 4,
+        "seconds": 2.64,
+        "fps_equiv": 90.9
+      },
+      "C_scene_scan": {
+        "frames": 240,
+        "seconds": 5.17,
+        "fps": 46.5
+      },
+      "D_ffmpeg_scene": {
+        "seconds": 2.37,
+        "fps_equiv": 101.3
+      }
+    }
+  },
+  "projection": {
+    "frames": 243117,
+    "runtime_s": 10140.0,
+    "stages_minutes": {
+      "360p": {
+        "full_decode": 2.2,
+        "scene_scan": 3.3,
+        "frame_extract_1_per_2s": 1.9,
+        "ffmpeg_scene_pass": 1.8
+      },
+      "1080p": {
+        "full_decode": 15.1,
+        "scene_scan": 17.7,
+        "frame_extract_1_per_2s": 11.7,
+        "ffmpeg_scene_pass": 11.4
+      },
+      "2160p": {
+        "full_decode": 74.9,
+        "scene_scan": 87.1,
+        "frame_extract_1_per_2s": 55.8,
+        "ffmpeg_scene_pass": 50.1
+      }
+    }
+  },
+  "storage_model": {
+    "source_uhd_gib": 85.0,
+    "source_bluray_gib": 30.0,
+    "stills_1080p_jpeg_q2_count": 5070,
+    "stills_1080p_jpeg_q2_gib": 1.04,
+    "stills_1080p_png_gib": 9.44,
+    "every_frame_1080p_png_gib": 452.8,
+    "every_frame_1080p_raw_rgb_gib": 1408.5
+  }
+}

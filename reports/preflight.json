@@ -1,0 +1,190 @@
+{
+  "generated_utc": "2026-12-26T13:39:21+00:00",
+  "system": {
+    "hostname": "e2b.local",
+    "platform": "Linux-6.1.158+-x86_64-with-glibc2.36",
+    "kernel": "6.1.158+",
+    "machine": "x86_64",
+    "python": "3.11.2",
+    "cpu": {
+      "logical_cores": 2,
+      "model": [
+        "Intel(R) Xeon(R) Processor @ 2.60GHz"
+      ],
+      "flags_subset": [
+        "fma",
+        "sse4_2",
+        "aes",
+        "avx2",
+        "avx512f",
+        "sha_ni",
+        "avx512bw",
+        "avx512_vnni"
+      ],
+      "l3_cache": [
+        "55296 KB"
+      ]
+    },
+    "ram": {
+      "MemTotal": "4034452 kB",
+      "MemAvailable": "3738724 kB",
+      "SwapTotal": "0 kB"
+    },
+    "disk_root": {
+      "total_gb": 21.83,
+      "used_gb": 1.69,
+      "free_gb": 19.86
+    },
+    "gpu": "none",
+    "nvidia": "none"
+  },
+  "tooling": {
+    "ffmpeg": "/home/user/.local/bin/ffmpeg",
+    "ffprobe": "/home/user/.local/bin/ffprobe",
+    "mediainfo": null,
+    "mkvinfo": null,
+    "MP4Box": null,
+    "convert": "/usr/bin/convert",
+    "montage": "/usr/bin/montage",
+    "gs": null,
+    "handbrake": null,
+    "vlc": null,
+    "mpv": null,
+    "imageio_ffmpeg": "0.8.2",
+    "ffmpeg_binary": "/usr/local/lib/python3.11/dist-packages/imageio_ffmpeg/binaries/ffmpeg-linux-x86_64-v9.0.2",
+    "ffmpeg_version": "ffmpeg version n9.0.2-17-g2a571b6068-20260930 Copyright (c) 2000-2026 the FFmpeg developers",
+    "python_libs": {
+      "numpy": "2.4.6",
+      "PIL": "13.0.0",
+      "scipy": "1.17.1",
+      "av": "18.1.1",
+      "cv2": null,
+      "matplotlib": "3.11.2",
+      "imageio": null,
+      "moviepy": null,
+      "sklearn": null
+    }
+  },
+  "egress": {
+    "Apple TV (iTunes) store": {
+      "host": "tv.apple.com",
+      "url": "https://tv.apple.com/us/movie/interstellar/umc.cmc.4v1x0v1njmv1njmv1njmv1njm",
+      "dns": "151.101.3.6",
+      "tcp_443": "open",
+      "tls": "FAIL SSLZeroReturnError: TLS/SSL connection has been closed (EOF) (_ssl.c:992)",
+      "latency_ms": 34.8,
+      "http_code": "000",
+      "verdict": "blocked / no route"
+    },
+    "Amazon Prime Video": {
+      "host": "www.amazon.com",
+      "url": "https://www.amazon.com/dp/B00NGV8K2Y",
+      "dns": "3.162.30.25",
+      "tcp_443": "open",
+      "tls": "FAIL SSLZeroReturnError: TLS/SSL connection has been closed (EOF) (_ssl.c:992)",
+      "latency_ms": 41.4,
+      "http_code": "000",
+      "verdict": "blocked / no route"
+    },
+    "Fandango at Home (Vudu)": {
+      "host": "athome.fandango.com",
+      "url": "https://athome.fandango.com/content/browse/details/Interstellar/129444",
+      "dns": "184.30.150.137",
+      "tcp_443": "open",
+      "tls": "FAIL SSLZeroReturnError: TLS/SSL connection has been closed (EOF) (_ssl.c:992)",
+      "latency_ms": 13.1,
+      "http_code": "000",
+      "verdict": "blocked / no route"
+    },
+    "Google Play / YouTube": {
+      "host": "play.google.com",
+      "url": "https://play.google.com/store/movies/details?id=zSWdZVtXT7E",
+      "dns": "142.251.154.7",
+      "tcp_443": "open",
+      "tls": "FAIL SSLZeroReturnError: TLS/SSL connection has been closed (EOF) (_ssl.c:992)",
+      "latency_ms": 8.2,
+      "http_code": "000",
+      "verdict": "blocked / no route"
+    },
+    "Paramount+": {
+      "host": "www.paramountplus.com",
+      "url": "https://www.paramountplus.com/movies/",
+      "dns": "146.75.41.91",
+      "tcp_443": "open",
+      "tls": "FAIL SSLZeroReturnError: TLS/SSL connection has been closed (EOF) (_ssl.c:992)",
+      "latency_ms": 5.0,
+      "http_code": "000",
+      "verdict": "blocked / no route"
+    },
+    "Movies Anywhere": {
+      "host": "moviesanywhere.com",
+      "url": "https://moviesanywhere.com/movie/interstellar-2014",
+      "dns": "18.238.217.11",
+      "tcp_443": "open",
+      "tls": "FAIL SSLZeroReturnError: TLS/SSL connection has been closed (EOF) (_ssl.c:992)",
+      "latency_ms": 19.9,
+      "http_code": "000",
+      "verdict": "blocked / no route"
+    },
+    "iTunes Store API": {
+      "host": "itunes.apple.com",
+      "url": "https://itunes.apple.com/search?term=interstellar&entity=movie",
+      "dns": "23.199.20.33",
+      "tcp_443": "open",
+      "tls": "FAIL SSLZeroReturnError: TLS/SSL connection has been closed (EOF) (_ssl.c:992)",
+      "latency_ms": 36.7,
+      "http_code": "000",
+      "verdict": "blocked / no route"
+    },
+    "Blender open movies (ctrl)": {
+      "host": "download.blender.org",
+      "url": "https://download.blender.org/durian/movies/",
+      "dns": "172.66.172.236",
+      "tcp_443": "open",
+      "tls": "FAIL SSLZeroReturnError: TLS/SSL connection has been closed (EOF) (_ssl.c:992)",
+      "latency_ms": 21.0,
+      "http_code": "000",
+      "verdict": "blocked / no route"
+    },
+    "Archive.org (ctrl)": {
+      "host": "archive.org",
+      "url": "https://archive.org",
+      "dns": "207.241.224.2",
+      "tcp_443": "open",
+      "tls": "FAIL SSLZeroReturnError: TLS/SSL connection has been closed (EOF) (_ssl.c:992)",
+      "latency_ms": 4.5,
+      "http_code": "000",
+      "verdict": "blocked / no route"
+    },
+    "PyPI (allowed)": {
+      "host": "pypi.org",
+      "url": "https://pypi.org",
+      "dns": "151.101.64.223",
+      "tcp_443": "open",
+      "tls": "TLSv1.3",
+      "latency_ms": 56.7,
+      "http_code": "200",
+      "verdict": "reachable"
+    },
+    "npm (allowed)": {
+      "host": "registry.npmjs.org",
+      "url": "https://registry.npmjs.org",
+      "dns": "104.16.1.34",
+      "tcp_443": "open",
+      "tls": "TLSv1.3",
+      "latency_ms": 50.8,
+      "http_code": "200",
+      "verdict": "reachable"
+    },
+    "GitHub (allowed)": {
+      "host": "api.github.com",
+      "url": "https://api.github.com",
+      "dns": "20.29.134.17",
+      "tcp_443": "open",
+      "tls": "TLSv1.3",
+      "latency_ms": 17.8,
+      "http_code": "200",
+      "verdict": "reachable"
+    }
+  }
+}
